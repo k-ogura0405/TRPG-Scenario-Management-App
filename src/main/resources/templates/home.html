@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ホーム - TRPGシナリオ管理</title>
+</head>
+<body>
+<h1>TRPGシナリオ管理</h1>
+
+<p>
+    ログイン中：
+    <strong th:text="${displayName}">表示名</strong>
+    （<span th:text="${username}">username</span>）
+</p>
+
+<form th:action="@{/logout}" method="post">
+    <button type="submit">ログアウト（アカウント切替）</button>
+</form>
+</body>
+</html>
